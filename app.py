@@ -247,7 +247,7 @@ if st.button("Coba tekan saya"):
     Terima kasih juga sudah tahan satu tahun ini dengan saya.  
 
     Untuk hadiahnya saya pastikan menyusul setelah program ini   
-    Selamat hari Valentine dan selamat satu tahun kita.  
+    Selamat hari Valentine dan selamat satu tahun .  
 
     Semoga lancar semuanya — KKN-nya enu, skripsinya saya.  
     Semoga cepat ketemu lagi.  
@@ -256,3 +256,4 @@ if st.button("Coba tekan saya"):
     """)
 
 st.caption("Dibuat dengan pusing ulu wkwkwk ")
+
